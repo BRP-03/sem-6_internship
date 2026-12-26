@@ -1,0 +1,5 @@
+venv/
+.venv/
+__pycache__/
+task1/.env
+.env
