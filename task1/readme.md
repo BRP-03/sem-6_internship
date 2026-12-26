@@ -14,6 +14,3 @@ This repository contains the initial setup and starter scripts for my Sem-6 inte
    ```bash
    python -m venv venv
    .\venv\Scripts\Activate.ps1
-
-Output :
-![Alt text](task1/task1-output.png)
