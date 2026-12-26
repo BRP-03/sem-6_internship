@@ -16,4 +16,4 @@ This repository contains the initial setup and starter scripts for my Sem-6 inte
    .\venv\Scripts\Activate.ps1
 
 Output :
-![Alt text](task1-output.png)
+![Alt text](\task1-output.png)
